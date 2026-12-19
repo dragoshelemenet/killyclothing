@@ -148,3 +148,6 @@ a.instagram-btn:link {
 .instagram-btn img {
   filter: invert(1) !important;
 }
+
+/* Website & SEO credit */
+.footer-credit{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.72);text-align:center}.footer-credit a{color:#fff;text-decoration:underline;text-underline-offset:3px}.footer-credit a:hover{color:var(--pink)}
